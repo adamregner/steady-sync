@@ -1,0 +1,1 @@
+Steady app backups. backup.enc.json is locked with the scale code; each save is a commit, so older backups stay in the history.
